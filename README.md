@@ -6,27 +6,21 @@
 <!-- Minimalist Status / Profile Pills -->
 <p>
   <img src="https://img.shields.io/badge/chennai-0d1117?style=flat-square&logo=googlemaps&logoColor=FF5447" />
-  <img src="https://img.shields.io/badge/research%20intern%20@%20authenta-0d1117?style=flat-square" />
   <a href="https://www.linkedin.com/in/jebez-oswald"><img src="https://img.shields.io/badge/linkedin-134E8E?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/DevJebez"><img src="https://komarev.com/ghpvc/?username=DevJebez&color=0d1117&style=flat-square&label=views" /></a>
 </p>
 
 </div>
 
-> dual-degree grind, raw math in the black, no pack, write it back from scratch,  
-> authenta on the clock, frame-locked on the fake, zero trace when the weights attach.  
-> split stems, route the entropy, fastAPI, qdrant, pipe tight till the system snaps,  
-> strings hum in the dark while the gpu barks, whole stack wired straight through the cracks.  
+Building computer vision, audio AI, and applied machine learning systems.
 
 `python` `pytorch` `fastapi` `java` `c++` `sql` `opencv` `qdrant`
 
 ---
-
 <div align="center">
 
-<!-- Stats & Languages UI Cards -->
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=DevJebez&show_icons=true&bg_color=0d1117&title_color=FFB33F&text_color=c9d1d9&icon_color=FF5447&border_color=134E8E&hide_rank=true" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevJebez&layout=compact&bg_color=0d1117&title_color=FFB33F&text_color=c9d1d9&border_color=134E8E" />
+<!-- Commit Streak Card -->
+<img src="https://streak-stats.demolab.com?user=DevJebez&theme=dark&background=0d1117&border=134E8E&stroke=134E8E&ring=FF5447&fire=FFB33F&currStreakLabel=FFB33F&sideLabels=c9d1d9&dates=8b949e" width="60%" />
 
 <br />
 
